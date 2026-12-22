@@ -1,0 +1,17 @@
+[theme]
+base = "dark"
+primaryColor = "#B54B75"
+backgroundColor = "#0A0A0D"
+secondaryBackgroundColor = "#110E16"
+textColor = "#F2EDF1"
+font = "sans serif"
+
+[theme.sidebar]
+backgroundColor = "#0E0B12"
+secondaryBackgroundColor = "#17131E"
+textColor = "#F2EDF1"
+borderColor = "#2A2030"
+
+[server]
+# Use 8510 to avoid the local conflict on 127.0.0.1:8502
+port = 8510
